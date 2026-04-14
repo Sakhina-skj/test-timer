@@ -1,0 +1,124 @@
+body {
+  margin:0;
+  font-family:Segoe UI;
+  background:#0a0f1a;
+  color:white;
+  overflow:hidden;
+}
+
+/* SCREENS */
+.screen {
+  position:absolute;
+  width:100%;
+  height:100%;
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+
+.active {
+  display:flex;
+  animation:fade 1s ease;
+}
+
+@keyframes fade {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+
+/* CARD */
+.card {
+  padding:40px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(15px);
+  box-shadow:0 0 30px rgba(0,255,255,0.2);
+  text-align:center;
+}
+
+h1 {
+  color:#00ffff;
+}
+
+.start-btn {
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.start-btn:hover {
+  transform:scale(1.05);
+  box-shadow:0 0 20px cyan;
+}
+
+/* MAIN */
+.container {
+  display:none;
+  position:absolute;
+  width:500px;
+  height:500px;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+}
+
+.timer-box {
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  font-size:52px;
+  color:#00ffff;
+}
+
+/* AVATAR */
+.avatar {
+  width:110px;
+  height:110px;
+  border-radius:20%;
+  overflow:hidden;
+  position:absolute;
+}
+
+.avatar img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* POSITIONS */
+.a1 { top:-130px; left:50%; transform:translateX(-50%); }
+.a2 { top:0; right:-130px; }
+.a3 { top:50%; right:-130px; transform:translateY(-50%); }
+.a4 { bottom:0; right:-130px; }
+.a5 { bottom:-130px; left:50%; transform:translateX(-50%); }
+.a6 { bottom:0; left:-130px; }
+.a7 { top:50%; left:-130px; transform:translateY(-50%); }
+.a8 { top:0; left:-130px; }
+
+/* CRY */
+.cry { animation:shake 0.4s infinite; }
+
+@keyframes shake {
+  50%{transform:translate(2px,-2px);}
+}
+
+/* TEAR */
+.tear {
+  position:absolute;
+  width:8px;
+  height:12px;
+  background:#00bfff;
+  border-radius:50%;
+  top:30%;
+  left:40%;
+  opacity:0;
+}
+
+.cry .tear {
+  animation:drop 1s infinite;
+  opacity:1;
+}
+
+@keyframes drop {
+  to {transform:translateY(20px);opacity:0;}
+}

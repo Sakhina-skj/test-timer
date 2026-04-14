@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Test Timer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SCREEN 1 -->
+<div id="screen1" class="screen active">
+  <div class="card">
+    <h1>Kashinath Jalan Automobiles</h1>
+    <h2>DSE, Telecaller & Receptionist Test</h2>
+    <p id="datetime"></p>
+  </div>
+</div>
+
+<!-- SCREEN 2 -->
+<div id="screen2" class="screen">
+  <div class="card">
+    <h2>Total Questions: 15</h2>
+    <h2>Total Time: 8 Minutes</h2>
+  </div>
+</div>
+
+<!-- SCREEN 3 -->
+<div id="screen3" class="screen">
+  <div class="card start-btn" id="startBtn">
+    <h2>Click to Start Test</h2>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div id="main" class="container">
+
+  <div class="avatar a1"><img><div class="tear"></div></div>
+  <div class="avatar a2"><img><div class="tear"></div></div>
+  <div class="avatar a3"><img><div class="tear"></div></div>
+  <div class="avatar a4"><img><div class="tear"></div></div>
+  <div class="avatar a5"><img><div class="tear"></div></div>
+  <div class="avatar a6"><img><div class="tear"></div></div>
+  <div class="avatar a7"><img><div class="tear"></div></div>
+  <div class="avatar a8"><img><div class="tear"></div></div>
+
+  <div class="timer-box">
+    <div id="timer">08:00</div>
+  </div>
+
+</div>
+
+<!-- END -->
+<div id="end" class="screen">
+  <h1>TIME'S UP ⏳</h1>
+</div>
+
+<audio id="tick" src="tick.mp3" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
